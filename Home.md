@@ -19,8 +19,7 @@ It should contain following section in near future!
 - Robot / PirUS
 - Fiches techniques
 
-## Section 4: Partie électro
-- mécanique et électronique
+## Section 4: Partie électro-mécanique et électronique
 
 ## Section 5: Partie informatique
 
@@ -30,7 +29,7 @@ It should contain following section in near future!
 
 ## Section 8: Senseurs et actuateurs
 
-## Section 9:Rapports
+## Section 9: Rapports
 - Documentation de chaque étape du processus de conception
 - Rapports d’avancement
 - Rapport final
