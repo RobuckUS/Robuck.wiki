@@ -23,7 +23,7 @@ It should contain following section in near future!
 
 ## Section 5: Partie informatique
 
-## Section 6:Dessins
+## Section 6: Dessins
 
 ## Section 7: Calculs
 
