@@ -1,6 +1,6 @@
 # Groupe `K-3`, Équipe `P-18`
 | Nom                     (Facebook)                                                          | Rôle               | Cip (email)                                | Prog.      | Profil
-|-------------------------------------------------------------------------------------------|--------------------|--------------------------------------------|------------|-
+|---------------------------------------------------------------------------------------------|--------------------|--------------------------------------------|------------|-
 | Jordan   Chabot         [(Jordan)](https://www.facebook.com/jordanchab)                     | R-Team, Correcteur | [chaj2343](mailto:chaj2343@USherbrooke.ca) | :zap:      | :hammer_and_wrench: TE
 | Matthieu Daoust         [(Matt)](https://www.facebook.com/matt.responsable.77)              | R-Doc, Secrétaire  | [daom2504](mailto:daom2504@USherbrooke.ca) | :computer: | :hammer_and_wrench: TE
 | Vincent  De Grâce       [(Vincent)](https://www.facebook.com/vincent.degrace.5)             | R-Élec             | [degv3101](mailto:degv3101@USherbrooke.ca) | :zap:      | :microscope:        SN
