@@ -13,7 +13,7 @@
 |3|NO
 |2|NC
 
-### Robot 31
+### Robot 31 (Jean)
 
 |Pin|Or(Ar)|Ma(Dr)|Br(Av)|Ve(Ga)|
 |---|--|--|--|--|
@@ -21,7 +21,7 @@
 | 2 |  |NO|NO|  |
 | 3 |  |NC|NC|  |
 
-### Robot 43
+### Robot 43 (Guy)
 
 |Pin|Or(Ar)|Ma(Dr)|Br(Av)|Ve(Ga)|
 |---|--|--|--|--|
