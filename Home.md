@@ -2,6 +2,10 @@ Welcome to the Robuck wiki!
 
 It should contain following section in near future!
 
+# How to write in markdown?
+
+[Markdown reference](https://commonmark.org/help/)
+
 ## Section 1: Échéancier et contrat d’équipe
 - Échéancier de départ
 - Échéancier révisé
