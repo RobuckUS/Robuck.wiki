@@ -2,7 +2,7 @@
 
 - Groupe `K-3`
 - Équipe `P-18`
-- Nom d'équipe: `RobuckUS`
+- Nom d'équipe: `Robuck`
 
 ## List of members
 
