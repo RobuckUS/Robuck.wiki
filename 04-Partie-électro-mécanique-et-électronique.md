@@ -36,9 +36,9 @@
 
 |Capteur|Digital pin|
 |-------|--|
-|U1A (1)|TODO|
-|U1B (2)|TODO|
-|U1C (3)|TODO|
+|U1A (1)|`TODO`|
+|U1B (2)|`TODO`|
+|U1C (3)|`TODO`|
 
 ### Robot 43 (Guy)
 |Capteur|Digital pin|
