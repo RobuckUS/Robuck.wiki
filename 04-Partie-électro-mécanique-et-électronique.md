@@ -28,3 +28,15 @@
 | 1 |C |nc|C |nc|
 | 2 |NO|c |NO|c |
 | 3 |NC|no|NC|no|
+
+
+## Pinout des capteurs de ligne blanche
+
+### Robot 31 (Jean)
+
+### Robot 43 (Guy)
+|Capteur|Digital pin|
+|-------|--|
+|U1A (1)|22|
+|U1B (2)|24|
+|U1C (3)|26|
