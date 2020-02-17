@@ -6,6 +6,10 @@ It should contain following section in near future!
 
 [Markdown reference](https://commonmark.org/help/)
 
+# How to add an existing project to GitHub using the command line
+
+[Adding an existing project to GitHub using the command line](https://help.github.com/en/github/importing-your-projects-to-github/adding-an-existing-project-to-github-using-the-command-line)
+
 ## Section 1: Échéancier et contrat d’équipe
 - Échéancier de départ
 - Échéancier révisé
